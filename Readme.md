@@ -11,7 +11,7 @@ This project is a full-featured e-commerce application with the following servic
 - **Orders Service**: Order management with Kafka integration (Node.js/Express/Mongodb)
 - **Payments Service**: Payment processing with Stripe integration and Kafka messaging (Node.js/Express/Mongodb)
 - **Client**: Frontend application (Next.js/React)
-- **Common NPM package**: [@cgecommerceproject/common](https://www.npmjs.com/package/@cgecommerceproject/common) - Its [Repo Link](https://github.com/Chaitanya31612/common-microservices-amazon-clone)
+- **Common NPM package**: [@cgecommerceproject/common](https://www.npmjs.com/package/@cgecommerceproject/common)
 
 ## Demo Video
 
@@ -413,7 +413,6 @@ The application implements a complete checkout flow with Stripe integration and 
 1. **Configuration**:
    - The Payments service uses the Stripe Node.js SDK
    - Requires a valid Stripe API key stored in Kubernetes secrets
-   - Uses Stripe API version "2025-04-30.basil"
    - Frontend uses `react-stripe-checkout` package for the checkout form
 
 2. **Payment Flow**:
